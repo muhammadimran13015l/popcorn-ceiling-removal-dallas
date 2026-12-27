@@ -271,3 +271,5 @@
 /* brand logo in nav */
 .brand{display:inline-flex;align-items:center;gap:.6rem}
 .brand-logo{width:38px;height:38px;border-radius:10px;flex:none}
+
+.x-sec{padding:56px 0}.x-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:24px}.x-card{border:1px solid #8886;border-radius:12px;padding:20px}.x-sec img{width:100%;height:auto;border-radius:12px}.x-sec figure{margin:0}.sample{display:inline-block;border:1px dashed currentColor;padding:2px 8px;font-size:.8rem}
