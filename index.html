@@ -579,7 +579,18 @@
             <div class="planner-actions"><button class="btn btn-primary" type="button" id="copyBrief">Copy brief</button><button class="btn btn-secondary" type="button" id="downloadBrief">Download .txt</button></div>
           </form>
         </div>
-      </div>
+      <div id="calc" class="calc"><h3>Popcorn Ceiling Removal Cost Calculator</h3>
+<div class="calc-grid">
+<label>Ceiling area (sq ft)<input id="c-area" type="number" min="50" max="20000" value="500" inputmode="numeric"></label>
+<label>Ceiling height<select id="c-h"><option value="1">Up to 9 ft</option><option value="1.1">10 to 12 ft</option><option value="1.2">Over 12 ft or vaulted</option></select></label>
+<label>Is the texture painted?<select id="c-p"><option value="0,0">No</option><option value="0.5,1">Yes or not sure</option></select></label>
+<label>Finish<select id="c-f"><option value="1,2">Smooth (Level 5)</option><option value="0.5,1">Orange peel or knockdown</option><option value="0,0">Removal and basic repair only</option></select></label>
+</div>
+<p class="calc-out" aria-live="polite">Estimated range: <strong id="c-out"></strong></p>
+<p class="calc-note">A rough planning figure, not a quote. Asbestos testing, abatement and major drywall repair are not included. <a href="contact.html">Request a written estimate</a>.</p></div>
+<style>.calc{margin:32px 0 0;padding:24px;border:2px solid #0b3d2e;border-radius:12px;background:#fff;color:#17251f}.calc h3{margin:0 0 16px;color:#0b3d2e}.calc-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.calc label{display:flex;flex-direction:column;gap:6px;font-weight:600}.calc input,.calc select{font:inherit;padding:10px;border:1px solid #9aaba3;border-radius:8px;background:#fff;color:#17251f;width:100%;box-sizing:border-box}.calc-out{font-size:1.1rem;margin:20px 0 8px}.calc-out strong{font-size:1.6rem;color:#0b3d2e;display:block}.calc-note{font-size:.85rem;margin:0}.calc .calc-note a{color:#0b3d2e}</style>
+<script>(function(){var $=function(i){return document.getElementById(i)};function run(){var a=+$('c-area').value,h=+$('c-h').value,p=$('c-p').value.split(','),f=$('c-f').value.split(',');if(!(a>=50&&a<=20000)){$('c-out').textContent='Enter 50 to 20,000 sq ft';return}var r=function(n){return '$'+(Math.round(n/10)*10).toLocaleString('en-US')};$('c-out').textContent=r(a*(1+ +p[0]+ +f[0])*h)+' to '+r(a*(2.5+ +p[1]+ +f[1])*h)}$('calc').addEventListener('input',run);run()})();</script>
+</div>
     </section>
 <section id="benefits" class="x-sec"><div class="wrap"><h2>Benefits of Removing Popcorn Ceilings</h2><p>A flat ceiling is easier to live with.</p><div class="x-grid"><article class="x-card"><h3>Brighter rooms</h3><p>Smooth surfaces reflect light more evenly.</p></article><article class="x-card"><h3>Easier care</h3><p>Less rough texture to trap dust and cobwebs.</p></article><article class="x-card"><h3>Simpler repairs</h3><p>Future patches are easier to blend with <a href="skim-coat-ceiling-repair.html">skim coat repair</a>.</p></article><article class="x-card"><h3>Buyer appeal</h3><p>An updated ceiling can help listing photos.</p></article></div></div></section>
 <section>
